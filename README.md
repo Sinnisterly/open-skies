@@ -58,6 +58,18 @@ New work goes on `main`. `forum` is `main` plus the commits that change the cred
 
 ---
 
+## Forks
+
+Versions of Open Skies made by the community:
+
+| Version | By | What's different |
+|---------|----|------------------|
+| [Open Skies 1.0.6 (Boneforge)](https://github.com/InfusedChooch/boneforge-menu-hub/tree/main/games/no-mans-sky) | [InfusedChooch](https://github.com/InfusedChooch) | Based on 1.0.5 and updated for No Man's Sky 7.15.1. Expedition data isn't built in, so you add your own files. |
+
+I don't maintain or support these versions, and they can change at any time. Check what you download, and report any problems on that version's GitHub page.
+
+---
+
 ## Build
 
 You'll need Windows x64, Visual Studio 2022 with the C++ desktop workload, and CMake 3.24+ (the one bundled with Visual Studio works).
